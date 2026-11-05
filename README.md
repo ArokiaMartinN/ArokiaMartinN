@@ -5,14 +5,14 @@
 
 - *🎓 Undergrad in Computer Science and Business Systems (2023-2027) @ Chennai Institute of Technology* <br>   
 - *Cloud Development Intern @ Hyland!*
+- *Ex - Cloud Network Engineer Intern @ Symbiotic Infotech Pvt. Ltd.*
+- *[TN-Skills State Level Cloud Computing - Top 7](https://www.linkedin.com/posts/arokia-martin-n-548692290_tnskills2025-indiaskills-cloudcomputing-activity-7404518214501642241-BLEW?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEaUcYgBNa8ZVtUKFojbxjJyIb_bm-uPlRM)!*
+- *IEEE ICDSBS 2025, ICECI 2026 Published Author: [Article 1](https://ieeexplore.ieee.org/document/11031693) , [Article 2](https://ieeexplore.ieee.org/document/11031693)!*
 - *📄 Here's Link to My [Resume'a](https://drive.google.com/file/d/1CUXNVRNoymG08F3YgexLzm9zt425JEcw/view?usp=drive_link)!*
 - *☁️ 2X AWS Certified:*
     - *[AWS Certified Solutions Architect - Associate](https://drive.google.com/file/d/1v3D1rSDBZlXn77xMnO_HdcJFCTAThE-j/view?usp=sharing)!*
     - *[AWS Certified Cloud Practicioner](https://drive.google.com/file/d/1gGVDQ9FwfQPsqE4rJudJ3ISmzmCs5m7G/view?usp=drive_link)!*
-- *[TN-Skills State Level Cloud Computing - Top 7](https://www.linkedin.com/posts/arokia-martin-n-548692290_tnskills2025-indiaskills-cloudcomputing-activity-7404518214501642241-BLEW?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEaUcYgBNa8ZVtUKFojbxjJyIb_bm-uPlRM)!*
 - *Ex - SDE Intern: Agentic AI @ Ai Work.*
-- *Ex - Cloud Network Engineer Intern @ Symbiotic Infotech Pvt. Ltd.*
-- *IEEE ICDSBS 2025, ICECI 2026 Published Author: [Article 1](https://ieeexplore.ieee.org/document/11031693) , [Article 2](https://ieeexplore.ieee.org/document/11031693)!*
 - *Interned & Published an Article @ Center for Artificial Intelligence and Resesarch (CAIR), Chennai Institute of Technology.*
 - *2X National Level Hackathon Finalist! (IIT Delhi Handloom Hackathon, All India Technical Developers Hackathon).*
 - *4X NPTEL ELITE: NPTEL ELITE + SILVER - Ethical Hacking, NPTEL ELITE - Cloud Computing, DBMS, Data Analytics with Python!*
