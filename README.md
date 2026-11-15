@@ -4,7 +4,7 @@
 
 
 - *🎓 Undergrad in Computer Science and Business Systems (2023-2027) @ Chennai Institute of Technology* <br>   
-- *Cloud Engineer - I Intern @ Hyland*
+- *Cloud Development Intern @ Hyland*
 - *Ex - Cloud Network Engineer Intern @ Symbiotic Infotech Pvt. Ltd.*
 - *[TN-Skills State Level Cloud Computing - Top 7](https://www.linkedin.com/posts/arokia-martin-n-548692290_tnskills2025-indiaskills-cloudcomputing-activity-7404518214501642241-BLEW?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEaUcYgBNa8ZVtUKFojbxjJyIb_bm-uPlRM)*
 - *IEEE ICDSBS 2025, ICECI 2026 Published Author: [Article 1](https://ieeexplore.ieee.org/document/11031693) , [Article 2](https://ieeexplore.ieee.org/document/11031693)*
