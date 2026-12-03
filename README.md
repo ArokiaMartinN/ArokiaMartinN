@@ -3,11 +3,11 @@
 <img align="right" width="320" height="280" src="https://i.pinimg.com/originals/47/f0/34/47f0342cec72b800463bf003eac1257e.gif" />
 
 
-- *🎓 Undergrad in Computer Science and Business Systems (2023-2027) @ Chennai Institute of Technology* <br>   
+- *🎓 Undergrad in Computer Science and Business Systems (2023-2027) @ Chennai Institute<br>of Technology* <br>   
 - *Cloud Development Intern @ Hyland*
 - *Ex - Cloud Network Engineer Intern @ Symbiotic Infotech Pvt. Ltd.*
 - *TN-Skills State Level Cloud Computing - Top 7*
-*☁️ 4X AWS Certified:* - AWS Certified Solutions Architect - Associate, AWS Certified Developer - Associate, AWS Certified AI Practitioner, AWS Certified Cloud Practitioner*
+- *☁️ 4X AWS Certified:* - AWS Certified Solutions Architect - Associate, AWS Certified<br>Developer - Associate, AWS Certified AI Practitioner, AWS Certified Cloud Practitioner*
 - *IEEE ICDSBS 2025, ICECI 2026 Published Author: [Article 1](https://ieeexplore.ieee.org/document/11031693) , [Article 2](https://ieeexplore.ieee.org/document/11031693)*
 - *📄 Here's Link to My [Resume'a](https://drive.google.com/file/d/1T1AqkyPJ6i43heaZYDsajj8QDF74fG94/view?usp=drive_link)!*
 - *Ex - SDE Intern: Agentic AI @ Ai Work.*
